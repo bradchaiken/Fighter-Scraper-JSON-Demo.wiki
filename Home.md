@@ -15,5 +15,6 @@ Meh...well, luckily, I thought of that also. So, YOU can navigate to '/sherdog',
 *Ha! Good stuff.
 
 End-points:
+
 http://localhost:8080/boxrec?name=Your-Name&boxrecId=1437
 http://localhost:8080/sherdog?name=Your-Name&sherdogId=2224
