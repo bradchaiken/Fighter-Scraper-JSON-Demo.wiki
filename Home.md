@@ -13,3 +13,7 @@ Well, if you navigate to '/boxrec' and give it 'name' and 'boxrecId' params, it 
 Meh...well, luckily, I thought of that also. So, YOU can navigate to '/sherdog', and give it the same params as the 'boxrec' end-point. You will get your data as also.
 
 *Ha! Good stuff.
+
+End-points:
+http://localhost:8080/boxrec?name=Your-Name&boxrecId=1437
+http://localhost:8080/sherdog?name=Your-Name&sherdogId=2224
