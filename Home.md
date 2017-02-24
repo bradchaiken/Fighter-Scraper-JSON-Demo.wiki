@@ -10,7 +10,7 @@ Well, if you navigate to '/boxrec' and give it 'name' and 'boxrecId' params, it 
 
 *Hey, that is kind of cool, but I am not a huge fan of Boxing....Or Boxers.
 
-Meh...well, luckily, I thought of that also. So, YOU can navigate to '/sherdog', and give it the same params as the 'boxrec' end-point. You will get your data as also.
+Meh...well, luckily, I thought of that also. So, YOU can navigate to '/sherdog', and give it the same params as the 'boxrec' end-point. You will get your data as well.
 
 *Ha! Good stuff.
 
